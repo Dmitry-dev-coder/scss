@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Я студент</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Анимированное лого -->
+    <header class="header">
+        <div class="logo-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span class="logo-text">Студент</span>
+            </div>
+        </div>
+
+        <!-- Анимированное меню -->
+        <nav class="nav">
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-list" id="navList">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#study">Учеба</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Слайдер -->
+        <section class="slider-section">
+            <h2>Мои достижения</h2>
+            <div class="slider">
+                <div class="slider-track">
+                    <div class="slide">
+                        <i class="fas fa-code"></i>
+                        <h3>Веб-разработка</h3>
+                        <p>Освоил HTML, CSS, JavaScript</p>
+                    </div>
+                    <div class="slide">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Дизайн</h3>
+                        <p>Изучаю UI/UX дизайн</p>
+                    </div>
+                    <div class="slide">
+                        <i class="fas fa-database"></i>
+                        <h3>Базы данных</h3>
+                        <p>Работа с SQL и NoSQL</p>
+                    </div>
+                    <div class="slide">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Мобильная разработка</h3>
+                        <p>Начинаю изучать React Native</p>
+                    </div>
+                </div>
+                <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <!-- Контент -->
+        <section class="content">
+            <div class="card interactive-card">
+                <div class="card-icon">
+                    <i class="fas fa-book"></i>
+                </div>
+                <h3>Мои предметы</h3>
+                <p>В этом семестре изучаю веб-технологии, алгоритмы и базы данных.</p>
+            </div>
+
+            <div class="card interactive-card">
+                <div class="card-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Проекты</h3>
+                <p>Работаю над несколькими проектами для портфолио.</p>
+            </div>
+
+            <div class="card interactive-card">
+                <div class="card-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Студенческая жизнь</h3>
+                <p>Участвую в хакатонах и IT-мероприятиях.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Студент. Все права защищены.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
